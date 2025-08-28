@@ -21,6 +21,7 @@ public class DynamicJson {
 		JsonPath js = ResusableMetheods.rawtoJSON(response);
 		String ID =js.get("ID");
 		System.out.println(ID);
+		System.out.println("Changes reflected ");
 		
 		//to reuse the same attributes do delete  once created
 		
